@@ -1,0 +1,26 @@
+[Wed May 13 14:02:37 2026
+] Error: Division entre cero detectada.
+[Wed May 13 14:32:36 2026
+] Error: Valor negativo detectado.
+[Wed May 13 14:32:36 2026
+] Error: Entrada no numerica detectada.
+[Wed May 13 14:32:36 2026
+] Operacion correcta: 20 / 4
+[Wed May 13 14:44:04 2026
+] Inicio del monitoreo en tiempo real.
+[Wed May 13 14:44:04 2026
+] Operacion correcta: 100 / 10
+[Wed May 13 14:44:04 2026
+] Error: Division entre cero detectada.
+[Wed May 13 14:44:04 2026
+] Error: Entrada no numerica detectada.
+[Wed May 13 14:44:04 2026
+] Error: Valor negativo detectado.
+[Wed May 13 14:44:04 2026
+] Error: Valor negativo detectado.
+[Wed May 13 14:44:04 2026
+] Operacion correcta: 80 / 8
+[Wed May 13 14:44:04 2026
+] Fin del monitoreo en tiempo real.
+[Wed May 13 14:44:04 2026
+] Ejecucion finalizada correctamente.
